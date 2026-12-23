@@ -1,0 +1,14 @@
+{
+  "versionCode": 72,
+  "versionName": "1.72",
+  "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/download/v1.72/CoolrayHub-1.72.apk",
+  "sha256": "",
+  "mandatory": false,
+  "minVersionCode": 0,
+  "notes": {
+    "en": "• Voice messages with the Trip bot\n• Shorter Telegram chats (grouped history)",
+    "fr": "• Messages vocaux avec le bot Trajet\n• Discussions Telegram plus courtes (historique regroupé)",
+    "ru": "• Голосовые сообщения с ботом поездки\n• Короткие чаты Telegram (сгруппированная история)",
+    "ar": "• رسائل صوتية مع بوت الرحلة\n• محادثات تيليغرام أقصر (سجل مُجمَّع)"
+  }
+}
