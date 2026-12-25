@@ -4,11 +4,5 @@
   "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/download/v1.74/CoolrayHub.apk",
   "sha256": "",
   "mandatory": false,
-  "minVersionCode": 0,
-  "notes": {
-    "en": "Clearer update error messages",
-    "fr": "Messages d'erreur de mise à jour plus clairs",
-    "ru": "Более понятные сообщения об ошибках обновления",
-    "ar": "رسائل أخطاء تحديث أوضح"
-  }
+  "minVersionCode": 0
 }
