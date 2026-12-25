@@ -1,9 +1,14 @@
 {
   "versionCode": 78,
   "versionName": "1.78",
-  "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/download/v1.74/CoolrayHub.apk",
+  "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/download/v1.78/CoolrayHub.apk",
   "sha256": "",
   "mandatory": false,
   "minVersionCode": 0,
+  "notes": {
+    "en": "Clearer update error messages",
+    "fr": "Messages d'erreur de mise à jour plus clairs",
+    "ru": "Более понятные сообщения об ошибках обновления",
+    "ar": "رسائل أخطاء تحديث أوضح"
+  }
 }
-
