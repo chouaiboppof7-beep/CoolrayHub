@@ -1,14 +1,14 @@
 {
-  "versionCode": 101,
-  "versionName": "2.1",
+  "versionCode": 104,
+  "versionName": "2.4",
   "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/latest/download/CoolrayHub.apk",
   "sha256": "",
   "mandatory": false,
   "minVersionCode": 0,
   "notes": {
-    "en": "• Fixed: drawing the pattern (System tab, garage mode) no longer resets when the finger moves\n• Welcome video\n• New System tab: enable / disable ADB with a single button and restart the head unit\n• System functions protected by a PIN code and/or a pattern (one unlocks if you forget the other)\n• New update window in the app's style, with the list of new features\n• Floating brightness and volume bars settings moved to the Floating List tab",
-    "fr": "• Corrigé : le dessin du schéma (onglet Système, mode garage) ne se réinitialise plus quand le doigt bouge\n• Vidéo d'accueil\n• Nouvel onglet Système : activer / désactiver l'ADB avec un seul bouton et redémarrer la tablette\n• Fonctions système protégées par un code PIN et/ou un schéma (l'un déverrouille si vous oubliez l'autre)\n• Nouvelle fenêtre de mise à jour au style de l'application, avec la liste des nouveautés\n• Réglages des barres flottantes de luminosité et du son déplacés dans l'onglet Liste flottante",
-    "ru": "• Исправлено: рисование графического ключа (вкладка «Система», режим гаража) больше не сбрасывается при движении пальца\n• Приветственное видео\n• Новая вкладка «Система»: включение / выключение ADB одной кнопкой и перезагрузка планшета\n• Системные функции защищены PIN-кодом и/или графическим ключом (одно разблокирует, если забыли другое)\n• Новое окно обновления в стиле приложения со списком нововведений\n• Настройки плавающих шкал яркости и громкости перенесены во вкладку «Плавающий список»",
-    "ar": "• إصلاح: رسم النمط (تبويب النظام، وضع المرآب) لم يعد يُعاد تعيينه عند تحريك الإصبع\n• فيديو ترحيبي\n• تبويب جديد « النظام »: تفعيل / تعطيل ADB بزر واحد وإعادة تشغيل الشاشة\n• وظائف النظام محمية برمز PIN و/أو نمط (أحدهما يفتح إذا نسيت الآخر)\n• نافذة تحديث جديدة بأسلوب التطبيق مع قائمة الجديد\n• نُقلت إعدادات أشرطة السطوع والصوت العائمة إلى تبويب القائمة العائمة"
+    "en": "• Fixed: drawing the pattern (System tab, garage mode) no longer resets when the finger moves\n• New System tab: enable / disable ADB with a single button and restart the head unit\n• System functions protected by a PIN code and/or a pattern (one unlocks if you forget the other)\n• New update window in the app's style, with the list of new features\n• Floating brightness and volume bars settings moved to the Floating List tab",
+    "fr": "• Corrigé : le dessin du schéma (onglet Système, mode garage) ne se réinitialise plus quand le doigt bouge\n• Nouvel onglet Système : activer / désactiver l'ADB avec un seul bouton et redémarrer la tablette\n• Fonctions système protégées par un code PIN et/ou un schéma (l'un déverrouille si vous oubliez l'autre)\n• Nouvelle fenêtre de mise à jour au style de l'application, avec la liste des nouveautés\n• Réglages des barres flottantes de luminosité et du son déplacés dans l'onglet Liste flottante",
+    "ru": "• Исправлено: рисование графического ключа (вкладка «Система», режим гаража) больше не сбрасывается при движении пальца\n• Новая вкладка «Система»: включение / выключение ADB одной кнопкой и перезагрузка планшета\n• Системные функции защищены PIN-кодом и/или графическим ключом (одно разблокирует, если забыли другое)\n• Новое окно обновления в стиле приложения со списком нововведений\n• Настройки плавающих шкал яркости и громкости перенесены во вкладку «Плавающий список»",
+    "ar": "• فيديو الترحيب: يُعرض عند إعادة تشغيل الشاشة إذا انطفأت والناقل على\n• تبويب جديد « النظام »: تفعيل / تعطيل ADB بزر واحد وإعادة تشغيل الشاشة\n• وظائف النظام محمية برمز PIN و/أو نمط (أحدهما يفتح إذا نسيت الآخر)\n• نافذة تحديث جديدة بأسلوب التطبيق مع قائمة الجديد\n• نُقلت إعدادات أشرطة السطوع والصوت العائمة إلى تبويب القائمة العائمة"
   }
 }
