@@ -1,14 +1,14 @@
 {
-  "versionCode": 97,
-  "versionName": "1.97",
-  "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/latest/download/CoolrayHub.apk",
+  "versionCode": 99,
+  "versionName": "1.99",
+  "apkUrl": "https://github.com/chouaiboppof7-beep/CoolrayHub/releases/download/v1.99/CoolrayHub.apk",
   "sha256": "",
   "mandatory": false,
   "minVersionCode": 0,
   "notes": {
-    "en": "• Voice messages with your loved ones: chime, listen / pause, reply, send to one or several people from the steering wheel or the floating list\n• Telegram: « trip started » announcement, « position » with date and real parking time (P or ignition off)\n• Volume bar next to brightness, vertical or horizontal (bottom centre); bars settings moved to the Floating List tab\n• Phone and tablet can now share an external Wi-Fi (NotifSender 1.29+)\n• Turn signal ignored when Safe Side View is disabled\n• Brightness remembered with headlights, bot setup crash fixed",
-    "fr": "• Messages vocaux avec vos proches : carillon, écoute / pause, réponse, envoi à une ou plusieurs personnes depuis le volant ou la liste flottante\n• Telegram : annonce « trajet démarré », « position » avec la date et l'heure réelle de stationnement (P ou contact coupé)\n• Barre du son à côté de la luminosité, verticale ou horizontale (en bas au centre) ; réglages des barres déplacés dans l'onglet Liste flottante\n• Téléphone et tablette peuvent partager un Wi-Fi externe (NotifSender 1.29+)\n• Clignotant ignoré quand Safe Side View est désactivé\n• Luminosité mémorisée avec les phares, plantage de la configuration du bot corrigé",
-    "ru": "• Голосовые сообщения с близкими: сигнал, прослушивание / пауза, ответ, отправка одному или нескольким с руля или плавающего списка\n• Telegram: сообщение «поездка начата», «position» с датой и реальным временем парковки (P или выключение зажигания)\n• Шкала громкости рядом с яркостью, вертикальная или горизонтальная (внизу по центру); настройки шкал перенесены во вкладку «Плавающий список»\n• Телефон и планшет могут работать через общий внешний Wi-Fi (NotifSender 1.29+)\n• Поворотник игнорируется, когда Safe Side View выключен\n• Яркость запоминается с фарами, исправлен сбой настройки бота",
-    "ar": "• رسائل صوتية مع أقاربك: نغمة، استماع / إيقاف مؤقت، رد، إرسال لشخص أو عدة أشخاص من المقود أو القائمة العائمة\n• تيليغرام: إعلان « بدء الرحلة »، و« position » مع التاريخ ووقت الركن الحقيقي (P أو إطفاء المحرك)\n• شريط الصوت بجانب السطوع، عمودي أو أفقي (في الأسفل بالوسط)؛ نُقلت إعدادات الأشرطة إلى تبويب القائمة العائمة\n• يمكن للهاتف والشاشة استخدام شبكة Wi-Fi خارجية مشتركة (NotifSender 1.29+)\n• تجاهل إشارة الانعطاف عند تعطيل Safe Side View\n• حفظ السطوع مع المصابيح، وإصلاح تعطل إعداد البوت"
+    "en": "• New System tab: enable / disable ADB with a single button and restart the head unit\n• System functions protected by a PIN code and/or a pattern (one unlocks if you forget the other)\n• New update window in the app's style, with the list of new features\n• Floating brightness and volume bars settings moved to the Floating List tab",
+    "fr": "• Nouvel onglet Système : activer / désactiver l'ADB avec un seul bouton et redémarrer la tablette\n• Fonctions système protégées par un code PIN et/ou un schéma (l'un déverrouille si vous oubliez l'autre)\n• Nouvelle fenêtre de mise à jour au style de l'application, avec la liste des nouveautés\n• Réglages des barres flottantes de luminosité et du son déplacés dans l'onglet Liste flottante",
+    "ru": "• Новая вкладка «Система»: включение / выключение ADB одной кнопкой и перезагрузка планшета\n• Системные функции защищены PIN-кодом и/или графическим ключом (одно разблокирует, если забыли другое)\n• Новое окно обновления в стиле приложения со списком нововведений\n• Настройки плавающих шкал яркости и громкости перенесены во вкладку «Плавающий список»",
+    "ar": "• تبويب جديد « النظام »: تفعيل / تعطيل ADB بزر واحد وإعادة تشغيل الشاشة\n• وظائف النظام محمية برمز PIN و/أو نمط (أحدهما يفتح إذا نسيت الآخر)\n• نافذة تحديث جديدة بأسلوب التطبيق مع قائمة الجديد\n• نُقلت إعدادات أشرطة السطوع والصوت العائمة إلى تبويب القائمة العائمة"
   }
 }
